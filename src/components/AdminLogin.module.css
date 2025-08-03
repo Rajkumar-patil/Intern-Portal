@@ -1,0 +1,18 @@
+
+
+.loginWrapper {
+  min-height: 100vh;
+  background: linear-gradient(to right, #2a2c2f, #2a5298);
+  padding: 20px;
+}
+
+.loginCard {
+  max-width: 400px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.loginCard:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}

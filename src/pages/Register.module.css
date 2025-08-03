@@ -1,0 +1,26 @@
+.formWrapper {
+  background: linear-gradient(135deg, #1e1e2f, #2c3e50);
+  padding: 2rem;
+  border-radius: 20px;
+  margin-top: 2rem;
+  color: white;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.formWrapper input,
+.formWrapper textarea {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.formWrapper input:focus,
+.formWrapper textarea:focus {
+  border-color: #00f7ff;
+  box-shadow: 0 0 10px rgba(0, 247, 255, 0.5);
+}
+
+.formWrapper h2 {
+  color: #00f7ff;
+  font-weight: bold;
+}
